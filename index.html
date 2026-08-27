@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabor do Lucris | Restaurante Saudável</title>
+<meta name="description" content="Conheça o Sabor do Lucris, restaurante de alimentação saudável com buffet, pratos personalizados, bebidas naturais e opções equilibradas.">
+
+<!-- Schema.org — dados estruturados de Restaurante. Campos sensíveis ficam como placeholder, sem inventar informações reais. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Sabor do Lucris",
+  "servesCuisine": "Comida saudável",
+  "priceRange": "$$",
+  "description": "Restaurante de alimentação saudável com buffet por peso, pratos personalizados e bebidas naturais.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Preencher endereço]",
+    "addressLocality": "[Preencher cidade]",
+    "addressRegion": "[Preencher estado]",
+    "postalCode": "[Preencher CEP]",
+    "addressCountry": "BR"
+  },
+  "telephone": "[Preencher telefone]",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "21:00" }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER / NAV ===================== -->
+<header class="site-header" id="topo">
+  <div class="header-inner container">
+    <a href="#topo" class="brand">
+      <span class="brand-mark" aria-hidden="true">🍽️</span>
+      <span class="brand-text">Sabor do Lucris</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#monte-prato">Monte seu Prato</a>
+      <a href="#buffet">Buffet</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#local">Onde estamos</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="cartToggle" aria-label="Abrir carrinho">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-inner container">
+    <div class="hero-copy">
+      <p class="eyebrow">🌿 Alimentação equilibrada, todos os dias</p>
+      <h1>Sabor do <em>Lucris</em></h1>
+      <p class="tagline">Comida saudável, sabor que conquista.</p>
+      <p class="hero-text">Pratos frescos, ingredientes selecionados e um jeito simples de comer bem — no seu ritmo, do seu jeito.</p>
+
+      <div class="hero-buttons">
+        <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+        <a href="#monte-prato" class="btn btn-outline">Montar meu prato</a>
+        <a href="#buffet" class="btn btn-outline">Ver Buffet</a>
+      </div>
+
+      <p class="hero-sub">Escolha seu prato, monte sua refeição ou aproveite nosso buffet saudável.</p>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="plate-signature">
+        <svg viewBox="0 0 400 400" class="plate-svg">
+          <circle cx="200" cy="200" r="185" class="plate-rim"/>
+          <circle cx="200" cy="200" r="160" class="plate-well"/>
+          <path d="M200,200 L200,40 A160,160 0 0,1 338.6,120 Z" class="seg seg-protein"/>
+          <path d="M200,200 L338.6,120 A160,160 0 0,1 338.6,280 Z" class="seg seg-carb"/>
+          <path d="M200,200 L338.6,280 A160,160 0 0,1 200,360 Z" class="seg seg-veg"/>
+          <path d="M200,200 L200,360 A160,160 0 0,1 61.4,280 Z" class="seg seg-salad"/>
+          <path d="M200,200 L61.4,280 A160,160 0 0,1 61.4,120 Z" class="seg seg-sauce"/>
+          <path d="M200,200 L61.4,120 A160,160 0 0,1 200,40 Z" class="seg seg-carb2"/>
+        </svg>
+        <div class="plate-label plate-label-1">🍗 Proteína</div>
+        <div class="plate-label plate-label-2">🍚 Carboidrato</div>
+        <div class="plate-label plate-label-3">🥦 Legumes</div>
+        <div class="plate-label plate-label-4">🥗 Salada</div>
+        <div class="plate-label plate-label-5">🥑 Molho</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DIFERENCIAIS ===================== -->
+<section class="section diferenciais">
+  <div class="container">
+    <h2 class="section-title center">Por que escolher o Sabor do Lucris?</h2>
+    <div class="diferenciais-grid">
+      <div class="dif-card"><span>🥗</span><p>Ingredientes selecionados</p></div>
+      <div class="dif-card"><span>🥦</span><p>Alimentos frescos</p></div>
+      <div class="dif-card"><span>🍗</span><p>Opções variadas</p></div>
+      <div class="dif-card"><span>💚</span><p>Alimentação equilibrada</p></div>
+      <div class="dif-card"><span>⚡</span><p>Pedido rápido</p></div>
+      <div class="dif-card"><span>📦</span><p>Entrega</p></div>
+      <div class="dif-card"><span>🍽️</span><p>Buffet saudável</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARDÁPIO ===================== -->
+<section class="section" id="cardapio">
+  <div class="container">
+    <h2 class="section-title">🍽️ Cardápio</h2>
+    <p class="section-sub">Pratos prontos, bebidas e sobremesas — tudo pensado para o seu dia a dia.</p>
+
+    <div class="menu-controls">
+      <div class="search-bar">
+        <span aria-hidden="true">🔎</span>
+        <input type="text" id="searchInput" placeholder="O que você está procurando?">
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter-chip active" data-filter="todos">Todos</button>
+        <button class="filter-chip" data-filter="cafe">Café da manhã</button>
+        <button class="filter-chip" data-filter="lanches">Lanches</button>
+        <button class="filter-chip" data-filter="almoco">Almoço</button>
+        <button class="filter-chip" data-filter="jantar">Jantar</button>
+        <button class="filter-chip" data-filter="bebidas">Bebidas</button>
+        <button class="filter-chip" data-filter="sobremesas">Sobremesas</button>
+        <button class="filter-chip" data-filter="vegetariano">Vegetariano</button>
+      </div>
+    </div>
+
+    <div id="categoryGroups"></div>
+    <p class="empty-state" id="emptyState" hidden>Nenhum prato encontrado. Tente outra busca ou filtro.</p>
+  </div>
+</section>
+
+<!-- ===================== MONTE SEU PRATO ===================== -->
+<section class="section section-alt" id="monte-prato">
+  <div class="container">
+    <h2 class="section-title">🍽️ Monte seu Prato</h2>
+    <p class="section-sub">Cinco passos simples para montar a refeição do seu jeito.</p>
+
+    <div class="prato-builder">
+      <div class="prato-steps" id="pratoSteps"></div>
+
+      <aside class="prato-summary">
+        <h3>Seu prato</h3>
+        <ul id="pratoSummaryList" class="summary-list"></ul>
+        <div class="summary-total">
+          <span>Total</span>
+          <strong id="pratoTotal">R$ 0,00</strong>
+        </div>
+        <button class="btn btn-primary btn-block" id="addPratoBtn">Adicionar prato ao pedido</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BUFFET ===================== -->
+<section class="section" id="buffet">
+  <div class="container">
+    <h2 class="section-title">🥗 Buffet Saudável</h2>
+    <p class="section-sub">Monte seu prato escolhendo os alimentos disponíveis no nosso buffet.</p>
+
+    <div class="buffet-price-toggle">
+      <button class="toggle-chip active" data-mode="peso">Buffet por peso — R$ 69,90/kg</button>
+      <button class="toggle-chip" data-mode="livre">Buffet livre — R$ 49,90</button>
+    </div>
+
+    <div id="buffetCategories" class="buffet-categories"></div>
+
+    <div class="buffet-footer">
+      <div class="buffet-weight" id="buffetWeightRow">
+        <label for="buffetWeight">Peso do prato (kg)</label>
+        <input type="number" id="buffetWeight" min="0" step="0.01" value="0.450">
+        <span class="buffet-price" id="buffetPriceDisplay">R$ 31,46</span>
+      </div>
+      <button class="btn btn-primary" id="addBuffetBtn">Adicionar buffet ao pedido</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERIA ===================== -->
+<section class="section section-alt" id="galeria">
+  <div class="container">
+    <h2 class="section-title center">📸 Galeria</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item g1"><span>🥗</span><p>Saladas</p></div>
+      <div class="gallery-item g2"><span>🍗</span><p>Frango</p></div>
+      <div class="gallery-item g3"><span>🐟</span><p>Salmão</p></div>
+      <div class="gallery-item g4"><span>🍲</span><p>Bowls</p></div>
+      <div class="gallery-item g5"><span>🍓</span><p>Frutas</p></div>
+      <div class="gallery-item g6"><span>🥤</span><p>Bebidas</p></div>
+      <div class="gallery-item g7"><span>🏠</span><p>Restaurante</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AVALIAÇÕES ===================== -->
+<section class="section" id="avaliacoes">
+  <div class="container">
+    <h2 class="section-title center">⭐ O que nossos clientes dizem</h2>
+    <p class="section-sub center">Exemplos ilustrativos de avaliação — conteúdo de demonstração.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <p class="review-stars">★★★★★</p>
+        <p>"Prato bem montado e entrega rápida. Virou parte da minha rotina de semana."</p>
+        <p class="review-author">— Exemplo de avaliação</p>
+      </div>
+      <div class="review-card">
+        <p class="review-stars">★★★★★</p>
+        <p>"Gosto de poder pesar o prato no buffet e saber exatamente o que estou pagando."</p>
+        <p class="review-author">— Exemplo de avaliação</p>
+      </div>
+      <div class="review-card">
+        <p class="review-stars">★★★★☆</p>
+        <p>"Os smoothies são ótimos. Gostaria de mais opções de sobremesa sem açúcar."</p>
+        <p class="review-author">— Exemplo de avaliação</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LOCALIZAÇÃO ===================== -->
+<section class="section section-alt" id="local">
+  <div class="container local-grid">
+    <div>
+      <h2 class="section-title">📍 Onde estamos</h2>
+      <p class="local-name">Sabor do Lucris</p>
+      <p><strong>Endereço:</strong> [espaço para colocar endereço]</p>
+      <p><strong>Telefone:</strong> [espaço para colocar telefone]</p>
+      <div class="hours">
+        <p><strong>Segunda a sexta</strong><span>08:00 – 22:00</span></p>
+        <p><strong>Sábado</strong><span>08:00 – 23:00</span></p>
+        <p><strong>Domingo</strong><span>09:00 – 21:00</span></p>
+      </div>
+    </div>
+    <div class="map-placeholder" aria-hidden="true">
+      <span>🗺️</span>
+      <p>Espaço reservado para mapa / localização</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>🍽️ <strong>Sabor do Lucris</strong> — Comida saudável, sabor que conquista.</p>
+    <p class="footer-fine">Site de demonstração. Dados de contato, endereço e avaliações são placeholders.</p>
+  </div>
+</footer>
+
+<!-- ===================== BOTÃO FLUTUANTE CARRINHO (mobile) ===================== -->
+<button class="fab-cart" id="fabCart" aria-label="Abrir carrinho">
+  🛒 <span id="fabCartCount">0</span>
+</button>
+
+<!-- ===================== DRAWER DO CARRINHO ===================== -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+  <div class="cart-header">
+    <h3>🛒 Seu Pedido</h3>
+    <button class="close-btn" id="closeCart" aria-label="Fechar carrinho">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartBody">
+    <p class="cart-empty" id="cartEmptyMsg">Seu carrinho está vazio.</p>
+    <ul class="cart-list" id="cartList"></ul>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+    <div class="cart-line"><span>Taxa de entrega</span><strong id="cartDelivery">R$ 0,00</strong></div>
+    <div class="cart-line cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+    <button class="btn btn-outline btn-block" id="continueShopping">Continuar comprando</button>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Finalizar Pedido</button>
+  </div>
+</aside>
+
+<!-- ===================== MODAL CHECKOUT ===================== -->
+<div class="modal-overlay" id="checkoutOverlay">
+  <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-header">
+      <h3 id="checkoutTitle">Finalizar pedido</h3>
+      <button class="close-btn" id="closeCheckout" aria-label="Fechar">✕</button>
+    </div>
+
+    <form id="checkoutForm" class="modal-body">
+      <div class="form-group">
+        <label>Como você deseja receber?</label>
+        <div class="radio-row">
+          <label class="radio-pill"><input type="radio" name="tipoEntrega" value="entrega" checked> 🏠 Entrega</label>
+          <label class="radio-pill"><input type="radio" name="tipoEntrega" value="retirada"> 🏪 Retirar no restaurante</label>
+        </div>
+      </div>
+
+      <div id="enderecoFields" class="address-fields">
+        <div class="form-row">
+          <div class="form-group"><label for="cName">Nome</label><input type="text" id="cName" required></div>
+          <div class="form-group"><label for="cPhone">Telefone</label><input type="text" id="cPhone" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="cCep">CEP</label><input type="text" id="cCep"></div>
+          <div class="form-group"><label for="cCity">Cidade</label><input type="text" id="cCity"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="cBairro">Bairro</label><input type="text" id="cBairro"></div>
+          <div class="form-group"><label for="cRua">Rua</label><input type="text" id="cRua"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="cNumero">Número</label><input type="text" id="cNumero"></div>
+          <div class="form-group"><label for="cComplemento">Complemento</label><input type="text" id="cComplemento"></div>
+        </div>
+      </div>
+
+      <div class="form-group" id="retiradaFields" hidden>
+        <div class="form-row">
+          <div class="form-group"><label for="cNameR">Nome</label><input type="text" id="cNameR"></div>
+          <div class="form-group"><label for="cPhoneR">Telefone</label><input type="text" id="cPhoneR"></div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>💳 Forma de pagamento</label>
+        <div class="radio-row" id="paymentRow">
+          <label class="radio-pill"><input type="radio" name="pagamento" value="pix"> Pix</label>
+          <label class="radio-pill"><input type="radio" name="pagamento" value="credito"> Cartão de crédito</label>
+          <label class="radio-pill"><input type="radio" name="pagamento" value="debito"> Cartão de débito</label>
+          <label class="radio-pill"><input type="radio" name="pagamento" value="dinheiro"> Dinheiro</label>
+        </div>
+      </div>
+
+      <div class="form-group" id="trocoBlock" hidden>
+        <label>Precisa de troco?</label>
+        <div class="radio-row">
+          <label class="radio-pill"><input type="radio" name="precisaTroco" value="nao" checked> Não</label>
+          <label class="radio-pill"><input type="radio" name="precisaTroco" value="sim"> Sim</label>
+        </div>
+        <div id="trocoValorBlock" hidden>
+          <label for="trocoValor">Troco para quanto?</label>
+          <input type="number" id="trocoValor" min="0" step="0.01">
+          <p class="troco-result" id="trocoResult"></p>
+        </div>
+      </div>
+
+      <p class="form-error" id="formError" hidden></p>
+
+      <button type="submit" class="btn btn-primary btn-block">Confirmar pedido</button>
+    </form>
+  </div>
+</div>
+
+<!-- ===================== MODAL COMPROVANTE ===================== -->
+<div class="modal-overlay" id="receiptOverlay">
+  <div class="modal receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+    <div class="modal-header">
+      <h3 id="receiptTitle">Comprovante do pedido</h3>
+      <button class="close-btn" id="closeReceipt" aria-label="Fechar">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="receipt" id="receiptContent"></div>
+      <div class="receipt-actions">
+        <button class="btn btn-outline btn-block" id="printReceipt">🖨️ Imprimir comprovante</button>
+        <button class="btn btn-primary btn-block" id="backToStart">Voltar ao início</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
